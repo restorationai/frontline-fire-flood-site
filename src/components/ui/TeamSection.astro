@@ -1,5 +1,6 @@
 ---
 import { brand } from '~/lib/brand';
+import { googleNameOr } from "~/lib/siteName";
 
 // Jared 2026-09-15: "I also uploaded individual photos of everyone on my
 // team. Please use those photos to make a team photo." Real headshots only
@@ -20,7 +21,7 @@ const members = Array.from({ length: 13 }, (_, i) => `/images/team/member-${Stri
             src={src}
             width="600"
             height="800"
-            alt={`${brand.displayName} team member`}
+            alt={`${googleNameOr(brand.displayName)} team member`}
             loading="lazy"
             decoding="async"
             class="w-full h-auto object-contain"
