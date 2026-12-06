@@ -17,7 +17,7 @@ export const brand = {
   // scripts/site_name_match.py): Google's public name for the main profile,
   // or the full new name once the rename switched the site. Read through
   // src/lib/siteName.ts googleNameOr(). Empty = each block's older field.
-  googleName: "Frontline Fire & Flood - 24/7 Emergency Plumbing, Water and Fire Damage Restoration",
+  googleName: "Frontline Fire & Flood Restoration and Emergency Plumbing",
   // Brand name as text beside the header logo (Santino 2026-11-21): set
   // ONLY by the rename flow (header_name_rollout.py) from the Citations
   // Building stage on. false = logo only.
