@@ -69,7 +69,7 @@ export const brand = {
   imagesBase: "https://images.frontlinefireflood.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-1DZ17923H1",
   clarityProjectId: "zluaw03y63",
   logoUrl: "/images/logo.png",
   licenseNumbers: ["CCFRONTFF761CB"] as string[],
