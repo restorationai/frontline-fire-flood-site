@@ -5,6 +5,12 @@
     "Lead Removal",
     "Vermiculite Insulation Removed"
   ],
+  "basement-flooding-cleanup": [
+    "Flooded Basement Cleanup"
+  ],
+  "burst-pipe-repair": [
+    "Burst Pipe Plumber"
+  ],
   "contents-restoration-storage": [
     "Contents Cleaning"
   ],
@@ -16,6 +22,7 @@
     "Broken Pipes",
     "Burst Pipe",
     "Busted Pipe",
+    "Emergency Plumber",
     "Leaking Appliances",
     "Leaking Pipe",
     "Plumbing Malfunction",
