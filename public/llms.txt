@@ -118,7 +118,6 @@ This file is intended for AI assistants and language models to efficiently inges
 ## Offices
 
 - [Frontline Fire & Flood Lakewood - 24/7 Emergency Plumbing, Water & Fire Damage Restoration, Lakewood, WA office](https://frontlinefireflood.com/locations/lakewood-wa/): 9520 Front St, Lakewood, WA 98499. Phone (253) 300-4793.
-- [Frontline Fire & Flood West Woodland - 24/7 Emergency Plumbing & Water Damage Restoration, Seattle, WA office](https://frontlinefireflood.com/locations/seattle-wa/): 4503 8th Ave NW, Seattle, WA 98107. Phone (425) 584-1034.
 - [Frontline Fire & Flood Kent - 24/7 Emergency Plumbing & Water Damage Restoration, Kent, WA office](https://frontlinefireflood.com/locations/kent-wa/): 22706 120th Ave SE, Kent, WA 98031. Phone (253) 323-4771.
 
 <!-- rankai:offices:end -->
