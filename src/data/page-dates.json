@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-07",
+  "modified": "2026-12-15",
   "published": "2026-09-03"
  },
  "/about/": {
@@ -66,6 +66,10 @@
  "/blog/burst-pipe-in-tacoma-who-to-call-first/": {
   "modified": "2026-11-03",
   "published": "2026-11-03"
+ },
+ "/blog/burst-pipe-water-damage-cost-tacoma-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/blog/case-study-what-a-water-damage-restoration-call-looks-like-when-it-goes-right/": {
   "modified": "2026-10-18",
@@ -231,6 +235,22 @@
   "modified": "2026-12-06",
   "published": "2026-09-03"
  },
+ "/service-areas/algona-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/algona-wa/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/algona-wa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/algona-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/anderson-island-wa/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -379,6 +399,22 @@
   "modified": "2026-12-06",
   "published": "2026-09-11"
  },
+ "/service-areas/buckley-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/buckley-wa/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/buckley-wa/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/buckley-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/burien-wa/": {
   "modified": "2026-12-06",
   "published": "2026-09-11"
@@ -467,6 +503,50 @@
   "modified": "2026-12-06",
   "published": "2026-09-11"
  },
+ "/service-areas/dash-point-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dash-point-wa/emergency-board-up-tarping/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dash-point-wa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dash-point-wa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dash-point-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/des-moines-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/des-moines-wa/emergency-board-up-tarping/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/des-moines-wa/emergency-plumbing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/des-moines-wa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/des-moines-wa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/des-moines-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/dupont-wa/": {
   "modified": "2026-12-06",
   "published": "2026-09-03"
@@ -506,6 +586,14 @@
  "/service-areas/dupont-wa/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-03"
+ },
+ "/service-areas/edgewood-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/edgewood-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/federal-way-wa/": {
   "modified": "2026-12-06",
@@ -558,6 +646,14 @@
  "/service-areas/fife-heights-wa/": {
   "modified": "2026-12-06",
   "published": "2026-10-17"
+ },
+ "/service-areas/fife-heights-wa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fife-heights-wa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/fife-heights-wa/water-damage-restoration/": {
   "modified": "2026-12-06",
@@ -811,6 +907,30 @@
   "modified": "2026-12-06",
   "published": "2026-09-03"
  },
+ "/service-areas/lake-tapps-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lake-tapps-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lakeland-north-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lakeland-north-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lakeland-south-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lakeland-south-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/lakewood-wa/": {
   "modified": "2026-12-06",
   "published": "2026-10-02"
@@ -934,6 +1054,22 @@
  "/service-areas/olympia-wa/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-03"
+ },
+ "/service-areas/pacific-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pacific-wa/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pacific-wa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pacific-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/parkland-wa/": {
   "modified": "2026-12-06",
@@ -1223,6 +1359,34 @@
   "modified": "2026-12-06",
   "published": "2026-09-21"
  },
+ "/service-areas/sumner-wa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sumner-wa/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sumner-wa/emergency-plumbing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sumner-wa/emergency-water-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sumner-wa/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sumner-wa/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/sumner-wa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/tacoma-wa/": {
   "modified": "2026-12-07",
   "published": "2026-09-03"
@@ -1416,11 +1580,11 @@
   "published": "2026-09-03"
  },
  "/services/basement-flooding-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/burst-pipe-repair/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/ceiling-water-damage-repair/": {
@@ -1440,7 +1604,7 @@
   "published": "2026-09-03"
  },
  "/services/emergency-plumbing/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-23"
  },
  "/services/emergency-water-removal/": {
