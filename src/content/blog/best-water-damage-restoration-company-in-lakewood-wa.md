@@ -84,7 +84,7 @@ A 4.4 rating across 122 reviews reflects solid but not perfect customer outcomes
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Frontline Fire & Flood | 4.9 | 137 | Yes | Yes (Firm + WRT + ASD) |
+| Frontline Fire & Flood | 4.9 | 138 | Yes | Yes (Firm + WRT + ASD) |
 | ProRevive Restoration | 5.0 | 26 | Not listed | Not listed |
 | SERVPRO of University Place/Lakewood West | 4.7 | 73 | Not listed | Not listed |
 | Seatown Restoration LLC | 5.0 | 22 | Not listed | Not listed |

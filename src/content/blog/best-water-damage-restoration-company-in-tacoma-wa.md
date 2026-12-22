@@ -56,7 +56,7 @@ ServiceMaster of Tacoma, at 5111 Burlington Way, Tacoma, WA 98409, holds a 4.6 G
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Frontline Fire & Flood | 4.9 | 137 | Yes | Yes |
+| Frontline Fire & Flood | 4.9 | 138 | Yes | Yes |
 | SERVPRO of Tacoma | 4.8 | 180 | Not listed | Not listed |
 | Eco Water Restoration of Tacoma | 5.0 | 43 | Not listed | Not listed |
 | Restoration & Renovation NW | 5.0 | 59 | Not listed | Not listed |
