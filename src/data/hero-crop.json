@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "3ac0c786a45b80b57d99a695d064d5d4c8e7304617ed3483218792fbba9bb253",
+  "subject": "Fleet of three Frontline Fire & Flood vans",
+  "box": [
+    0.0322,
+    0.34,
+    0.9678,
+    0.77
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    276,
+    0,
+    1313,
+    768
+  ],
+  "keep_top": 0.8
+}
