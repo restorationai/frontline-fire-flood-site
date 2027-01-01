@@ -84,7 +84,7 @@ A 4.4 rating across 122 reviews reflects solid but not perfect customer outcomes
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Frontline Fire & Flood | 4.9 | 137 | Yes | Yes (Firm + WRT + ASD) |
+| Frontline Fire & Flood | 4.9 | 138 | Yes | Yes (Firm + WRT + ASD) |
 | ProRevive Restoration | 5.0 | 26 | Not listed | Not listed |
 | SERVPRO of University Place/Lakewood West | 4.7 | 73 | Not listed | Not listed |
 | Seatown Restoration LLC | 5.0 | 22 | Not listed | Not listed |
@@ -114,7 +114,7 @@ On arrival, the crew performs a moisture assessment using thermal imaging and ca
 
 For Lakewood homeowners, Frontline also handles the insurance documentation from day one. They work directly with adjusters and produce the drying logs, moisture maps, and scope of work that protect your claim.
 
-If the water loss has been present long enough to raise mold concerns, Frontline's IICRC AMRT (Applied Microbial Remediation Technician) certification means the same company can assess and remediate mold without handing you off to a third party. Learn more about [water damage restoration](/services/water-damage-restoration/) or [water cleanup services](/services/emergency-water-removal/).
+If the water loss has been present long enough to raise mold concerns, Frontline's IICRC AMRT (Applied Microbial Remediation Technician) certification means the same company can assess and remediate mold without handing you off to a third party. Learn more about [water damage restoration in Lakewood](/services/water-damage-restoration/) or [water cleanup services](/services/emergency-water-removal/).
 
 To schedule an assessment or get a written scope for an active loss, call (253) 200-0503 or visit [frontlinefireflood.com](/contact/).
 

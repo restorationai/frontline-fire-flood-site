@@ -28,7 +28,7 @@ If you're comparing water damage restoration companies in Tacoma, WA, Frontline 
 
 Frontline Fire & Flood has worked water damage calls across the South Sound since 2014, and holds IICRC certification as a Certified Firm with technicians trained to the WRT (Water Damage Restoration Technician) and ASD (Applied Structural Drying) standards, plus EPA Lead-Safe certification for older Tacoma homes. The company operates on a 24/7 basis and is licensed under WA contractor license CCFRONTFF761CB, which anyone can verify through the state's [license lookup tool](https://secure.lni.wa.gov/verify/).
 
-On Google, Frontline carries a 4.9 rating from 137 reviews. The Tacoma office handles everything from a single burst pipe to multi-room Category 3 losses, and the team documents moisture readings and drying logs for insurance adjusters as part of the standard scope. Full service details live on the [water damage restoration page](/services/water-damage-restoration/), and you can [request an assessment through the contact page](/contact/).
+On Google, Frontline carries a 4.9 rating from 137 reviews. The Tacoma office handles everything from a single burst pipe to multi-room Category 3 losses, and the team documents moisture readings and drying logs for insurance adjusters as part of the standard scope. Full service details live on the [water damage restoration in Tacoma](/service-areas/tacoma-wa/water-damage-restoration/) page, and you can [request an assessment through the contact page](/contact/).
 
 ## How the Other Tacoma Water Damage Companies Compare
 
@@ -56,7 +56,7 @@ ServiceMaster of Tacoma, at 5111 Burlington Way, Tacoma, WA 98409, holds a 4.6 G
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Frontline Fire & Flood | 4.9 | 137 | Yes | Yes |
+| Frontline Fire & Flood | 4.9 | 138 | Yes | Yes |
 | SERVPRO of Tacoma | 4.8 | 180 | Not listed | Not listed |
 | Eco Water Restoration of Tacoma | 5.0 | 43 | Not listed | Not listed |
 | Restoration & Renovation NW | 5.0 | 59 | Not listed | Not listed |
@@ -72,7 +72,7 @@ Insurance coverage is the other piece. Most homeowners policies cover sudden, ac
 
 ## How Fast Should a Water Damage Company Respond in Tacoma?
 
-Standing water needs mitigation to start the same day, because mold can begin growing on wet materials within 24 to 48 hours per the [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home). Ask any company you're considering directly whether they dispatch after hours and whether the technician who answers the phone is the one who shows up, or whether the call routes to a national dispatch center first.
+Standing water needs [emergency water removal and mitigation](/service-areas/tacoma-wa/emergency-water-removal/) to start the same day, because mold can begin growing on wet materials within 24 to 48 hours per the [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home). Ask any company you're considering directly whether they dispatch after hours and whether the technician who answers the phone is the one who shows up, or whether the call routes to a national dispatch center first.
 
 Frontline Fire & Flood answers its own line 24/7 from the Tacoma-area office, which means the person scheduling your appointment already knows the local crew and equipment availability. For a deeper look at who to call first when water is actively spreading, see our [guide on who to call for water damage restoration in Tacoma](/blog/who-to-call-for-water-damage-restoration-in-tacoma-wa/).
 

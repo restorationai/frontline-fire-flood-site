@@ -5,6 +5,14 @@
     "Lead Removal",
     "Vermiculite Insulation Removed"
   ],
+  "basement-flooding-cleanup": [
+    "Basement Dehumidification",
+    "Flooded Basement Cleanup"
+  ],
+  "burst-pipe-repair": [
+    "Burst Pipe Plumber",
+    "Pipe Repair"
+  ],
   "contents-restoration-storage": [
     "Contents Cleaning"
   ],
@@ -13,6 +21,7 @@
     "Emergency Tarping"
   ],
   "emergency-plumbing": [
+    "24 Hour Plumber",
     "Broken Pipes",
     "Burst Pipe",
     "Busted Pipe",
@@ -60,6 +69,7 @@
     "Comprehensive Mold Testing",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Home Mold Remediation",
     "Mold and Odor Removal",
     "Mold Cleaning",
@@ -81,8 +91,10 @@
   ],
   "odor-removal": [
     "Air Purification",
+    "Cigarette Smoke Odor Removal",
     "Cleaning and Deodorization",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Smoke & Odor Removal"
   ],
   "sewage-cleanup": [
@@ -108,6 +120,7 @@
     "Carpet Water Damage",
     "Carpet Water Extraction",
     "Ceiling Water Damage Repair",
+    "Dehumidification",
     "Hardwood Floor Water Damage",
     "Insulation Removed",
     "Laminate Floor Water Damage",
